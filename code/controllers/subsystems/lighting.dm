@@ -40,7 +40,7 @@ SUBSYSTEM_DEF(lighting)
 /datum/controller/subsystem/lighting/stat_entry()
 	var/list/out = list(
 #ifdef USE_INTELLIGENT_LIGHTING_UPDATES
-		"IUR: [total_ss_updates ? round(total_instant_updates/(total_instant_updates+total_ss_updates)*100, 0.1) : "NaN"]%",
+		"IUR: [total_ss_updates ? round(total_instant_updates/(total_instant_updates+total_ss_updates)*100, 0.1) : "NaN"]% Instant: [force_queued ? "Disabled" : "Allowed"]",
 #endif
 		"T: { L: [total_lighting_sources] | C: [total_lighting_corners] | O: [total_lighting_overlays] | A: [total_ambient_turfs] }",
 		"P: { L: [light_queue.len - (lq_idex - 1)] | C: [corner_queue.len - (cq_idex - 1)] | O: [overlay_queue.len - (oq_idex - 1)] }",
