@@ -43,6 +43,7 @@
 	var/default_value
 	var/config_flags = CONFIG_FLAG_HAS_VALUE
 	var/protected = FALSE
+	var/requires_refreshing = FALSE
 
 	var/static/list/protected_vars = list(
 		"desc",

@@ -96,7 +96,8 @@ SUBSYSTEM_DEF(configuration)
 	for(var/config_type in all_config_decls)
 		var/decl/config/config_option = all_config_decls[config_type]
 		if(config_option.uid in loaded_values)
-			if(set_config_value(config_type, loaded_values[config_option.uid], defer_config_refresh = TRUE))
+			set_config_value(config_type, loaded_values[config_option.uid], defer_config_refresh = TRUE)
+			if(config_option.requires_refreshing)
 				config_to_refresh += config_option
 			loaded_values -= config_option.uid
 
