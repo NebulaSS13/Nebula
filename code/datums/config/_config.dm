@@ -20,13 +20,14 @@
 
 	// Identical values, no point updating.
 	if(config_option.value == new_value)
-		return
+		return FALSE
 
 	// Actually set the value.
 	var/old_value = config_option.value
 	config_option.set_value(new_value)
 	if(config_option.value != old_value && !defer_config_refresh)
 		config_option.update_post_value_set()
+	return TRUE
 
 /proc/toggle_config_value(var/config_decl)
 	var/decl/config/config_option = GET_DECL(config_decl)
@@ -43,7 +44,6 @@
 	var/default_value
 	var/config_flags = CONFIG_FLAG_HAS_VALUE
 	var/protected = FALSE
-	var/requires_refreshing = FALSE
 
 	var/static/list/protected_vars = list(
 		"desc",

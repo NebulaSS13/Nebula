@@ -70,7 +70,6 @@
 		"Defines world FPS. Defaults to 20.",
 		"Can also accept ticklag values (0.9, 0.5, etc) which will automatically be converted to FPS."
 	)
-	requires_refreshing = TRUE
 
 /decl/config/num/fps/sanitize_value()
 	..()
@@ -270,7 +269,6 @@
 /decl/config/toggle/hub_visibility
 	uid = "hub_visibility"
 	desc = "Hub visibility: If you want to be visible on the hub, uncomment the below line and be sure that Dream Daemon is set to visible. This can be changed in-round as well with toggle-hub-visibility if Dream Daemon is set correctly."
-	requires_refreshing = TRUE
 
 /decl/config/toggle/hub_visibility/update_post_value_set()
 	. = ..()

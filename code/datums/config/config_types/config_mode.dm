@@ -62,7 +62,6 @@
 	uid = "probabilities"
 	desc = "Relative probability of each mode."
 	default_value = list()
-	requires_refreshing = TRUE
 
 /decl/config/lists/mode_probabilities/Initialize()
 	var/list/all_modes = decls_repository.get_decls_of_subtype(/decl/game_mode)
