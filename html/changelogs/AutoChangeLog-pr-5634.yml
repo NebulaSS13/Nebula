@@ -1,6 +1,0 @@
-author: Bhijn and Co
-changes:
-  - {bugfix: 'Fixed config values not being refreshed during config loading. This
-      means that world FPS, hub visibility, and mode probabilities, can all be defined
-      via config properly now.'}
-delete-after: true
